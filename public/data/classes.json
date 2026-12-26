@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "name": "Morning HIIT",
+    "description": "High intensity interval training to improve fitness and stamina.",
+    "trainer": "James Wilson",
+    "date": "2027-01-05",
+    "time": "08:00",
+    "duration": 45,
+    "difficulty": "Intermediate",
+    "capacity": 20,
+    "bookedCount": 12
+  },
+  {
+    "id": 2,
+    "name": "Yoga Flow",
+    "description": "A relaxing yoga session focused on flexibility and balance.",
+    "trainer": "Sarah Johnson",
+    "date": "2027-01-05",
+    "time": "10:00",
+    "duration": 60,
+    "difficulty": "Beginner",
+    "capacity": 15,
+    "bookedCount": 8
+  },
+  {
+    "id": 3,
+    "name": "Strength Training",
+    "description": "Build strength through guided resistance exercises.",
+    "trainer": "Michael Brown",
+    "date": "2027-01-06",
+    "time": "09:00",
+    "duration": 50,
+    "difficulty": "Advanced",
+    "capacity": 12,
+    "bookedCount": 10
+  },
+  {
+    "id": 4,
+    "name": "Spin Cycling",
+    "description": "An energetic indoor cycling class.",
+    "trainer": "Emily Davis",
+    "date": "2027-01-06",
+    "time": "11:00",
+    "duration": 45,
+    "difficulty": "Intermediate",
+    "capacity": 18,
+    "bookedCount": 14
+  },
+  {
+    "id": 5,
+    "name": "Pilates",
+    "description": "Improve posture, core strength and flexibility.",
+    "trainer": "Olivia Taylor",
+    "date": "2027-01-07",
+    "time": "08:30",
+    "duration": 55,
+    "difficulty": "Beginner",
+    "capacity": 15,
+    "bookedCount": 6
+  },
+  {
+    "id": 6,
+    "name": "Boxing Fitness",
+    "description": "A full body workout using boxing techniques.",
+    "trainer": "David Smith",
+    "date": "2027-01-07",
+    "time": "17:00",
+    "duration": 45,
+    "difficulty": "Advanced",
+    "capacity": 16,
+    "bookedCount": 16
+  },
+  {
+    "id": 7,
+    "name": "Zumba",
+    "description": "A fun dance fitness session with energetic music.",
+    "trainer": "Jessica White",
+    "date": "2027-01-08",
+    "time": "12:00",
+    "duration": 50,
+    "difficulty": "Beginner",
+    "capacity": 25,
+    "bookedCount": 15
+  },
+  {
+    "id": 8,
+    "name": "CrossFit",
+    "description": "Functional movements combining strength and conditioning.",
+    "trainer": "Daniel Wilson",
+    "date": "2027-01-08",
+    "time": "18:00",
+    "duration": 60,
+    "difficulty": "Advanced",
+    "capacity": 12,
+    "bookedCount": 9
+  },
+  {
+    "id": 9,
+    "name": "Aqua Aerobics",
+    "description": "A low impact workout performed in the swimming pool.",
+    "trainer": "Rebecca Hall",
+    "date": "2027-01-09",
+    "time": "10:30",
+    "duration": 45,
+    "difficulty": "Beginner",
+    "capacity": 20,
+    "bookedCount": 11
+  },
+  {
+    "id": 10,
+    "name": "Bootcamp",
+    "description": "A challenging group workout combining cardio and strength.",
+    "trainer": "Chris Martin",
+    "date": "2027-01-09",
+    "time": "16:00",
+    "duration": 60,
+    "difficulty": "Intermediate",
+    "capacity": 20,
+    "bookedCount": 18
+  }
+]
