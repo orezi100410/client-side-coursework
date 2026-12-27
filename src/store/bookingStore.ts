@@ -6,6 +6,7 @@ import type { FitnessClass } from '../types';
 interface BookingStore {
   bookings: FitnessClass[];
   addBooking: (fitnessClass: FitnessClass) => void;
+  updateBooking: (id: number, updatedClass: FitnessClass) => void;
   removeBooking: (id: number) => void;
 }
 
@@ -17,6 +18,13 @@ const useBookingStore = create<BookingStore>()(
       addBooking: (fitnessClass) =>
         set((state) => ({
           bookings: [...state.bookings, fitnessClass],
+        })),
+
+      updateBooking: (id, updatedClass) =>
+        set((state) => ({
+          bookings: state.bookings.map((booking) =>
+            booking.id === id ? updatedClass : booking
+          ),
         })),
 
       removeBooking: (id) =>
