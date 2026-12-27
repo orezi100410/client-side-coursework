@@ -1,7 +1,7 @@
-
 import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import useAuthStore from '../store/authStore';
+import FormField from '../components/FormField';
 
 function Register() {
   const [email, setEmail] = useState('');
@@ -64,50 +64,41 @@ function Register() {
       <p>Join FitBook and start booking your favourite classes.</p>
 
       <form onSubmit={handleSubmit} className="login-form">
-        <label htmlFor="register-email">Email</label>
-        <input
-          id="register-email"
+        <FormField
+          label="Email"
           type="email"
+          name="register-email"
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
           placeholder="Enter your email"
           required
-          aria-invalid={showErrors && !!emailError}
+          error={showErrors ? emailError : ''}
+          ariaInvalid={showErrors && !!emailError}
+          onChange={setEmail}
         />
 
-        {showErrors && emailError && (
-          <p className="form-error">{emailError}</p>
-        )}
-
-        <label htmlFor="register-password">Password</label>
-        <input
-          id="register-password"
+        <FormField
+          label="Password"
           type="password"
+          name="register-password"
           value={password}
-          onChange={(e) => setPassword(e.target.value)}
           placeholder="Create a password"
           required
-          aria-invalid={showErrors && !!passwordError}
+          error={showErrors ? passwordError : ''}
+          ariaInvalid={showErrors && !!passwordError}
+          onChange={setPassword}
         />
 
-        {showErrors && passwordError && (
-          <p className="form-error">{passwordError}</p>
-        )}
-
-        <label htmlFor="confirm-password">Confirm Password</label>
-        <input
-          id="confirm-password"
+        <FormField
+          label="Confirm Password"
           type="password"
+          name="confirm-password"
           value={confirmPassword}
-          onChange={(e) => setConfirmPassword(e.target.value)}
           placeholder="Confirm your password"
           required
-          aria-invalid={showErrors && !!confirmPasswordError}
+          error={showErrors ? confirmPasswordError : ''}
+          ariaInvalid={showErrors && !!confirmPasswordError}
+          onChange={setConfirmPassword}
         />
-
-        {showErrors && confirmPasswordError && (
-          <p className="form-error">{confirmPasswordError}</p>
-        )}
 
         {registerError && (
           <p className="form-error" role="alert">

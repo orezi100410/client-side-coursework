@@ -1,7 +1,7 @@
-
 import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import useAuthStore from '../store/authStore';
+import FormField from '../components/FormField';
 
 function Login() {
   const [email, setEmail] = useState('');
@@ -56,35 +56,29 @@ function Login() {
       <p>Sign in to your FitBook account.</p>
 
       <form onSubmit={handleSubmit} className="login-form">
-        <label htmlFor="email">Email</label>
-        <input
-          id="email"
+        <FormField
+          label="Email"
           type="email"
+          name="email"
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
           placeholder="Enter your email"
           required
-          aria-invalid={showErrors && !!emailError}
+          error={showErrors ? emailError : ''}
+          ariaInvalid={showErrors && !!emailError}
+          onChange={setEmail}
         />
 
-        {showErrors && emailError && (
-          <p className="form-error">{emailError}</p>
-        )}
-
-        <label htmlFor="password">Password</label>
-        <input
-          id="password"
+        <FormField
+          label="Password"
           type="password"
+          name="password"
           value={password}
-          onChange={(e) => setPassword(e.target.value)}
           placeholder="Enter your password"
           required
-          aria-invalid={showErrors && !!passwordError}
+          error={showErrors ? passwordError : ''}
+          ariaInvalid={showErrors && !!passwordError}
+          onChange={setPassword}
         />
-
-        {showErrors && passwordError && (
-          <p className="form-error">{passwordError}</p>
-        )}
 
         {loginError && (
           <p className="form-error" role="alert">

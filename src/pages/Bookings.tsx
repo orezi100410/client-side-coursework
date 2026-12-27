@@ -3,6 +3,8 @@ import { useEffect, useState } from 'react';
 import useBookingStore from '../store/bookingStore';
 import { getClasses } from '../services/classesService';
 import type { FitnessClass } from '../types';
+import ClassCard from '../components/ClassCard';
+import StatusMessage from '../components/StatusMessage';
 
 function Bookings() {
   const bookings = useBookingStore((state) => state.bookings);
@@ -69,19 +71,19 @@ function Bookings() {
       <h1>My Bookings</h1>
 
       {bookings.length === 0 ? (
-        <p>You haven't booked any fitness classes yet.</p>
+       <StatusMessage
+  message="You haven't booked any fitness classes yet."
+  type="empty"
+/>
       ) : (
         <div className="class-grid">
           {bookings.map((fitnessClass) => (
-            <article className="class-card" key={fitnessClass.id}>
-              <h3>{fitnessClass.name}</h3>
-
-              <p>{fitnessClass.description}</p>
-              <p>Trainer: {fitnessClass.trainer}</p>
-              <p>Duration: {fitnessClass.duration} minutes</p>
-              <p>Date: {fitnessClass.date}</p>
-              <p>Time: {fitnessClass.time}</p>
-
+            <ClassCard
+              key={fitnessClass.id}
+              fitnessClass={fitnessClass}
+              actionLabel="Cancel Booking"
+              onAction={() => removeBooking(fitnessClass.id)}
+            >
               {editingId === fitnessClass.id ? (
                 <div>
                   <label htmlFor={`class-${fitnessClass.id}`}>
@@ -126,7 +128,7 @@ function Bookings() {
                       setError('');
                     }}
                   >
-                    Cancel
+                    Cancel Edit
                   </button>
                 </div>
               ) : (
@@ -137,19 +139,14 @@ function Bookings() {
                   Edit Booking
                 </button>
               )}
-
-              <button
-                className="book-button"
-                onClick={() => removeBooking(fitnessClass.id)}
-              >
-                Cancel Booking
-              </button>
-            </article>
+            </ClassCard>
           ))}
         </div>
       )}
 
-      {error && <p role="alert" className="form-error">{error}</p>}
+      {error && (
+  <StatusMessage message={error} type="error" />
+)}
     </main>
   );
 }
