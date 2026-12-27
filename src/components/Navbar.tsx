@@ -29,9 +29,12 @@ function Navbar() {
           Logout
         </button>
       ) : (
-        <Link to="/login" className="nav-button">
-          Login
-        </Link>
+        <div className="nav-links">
+          <Link to="/login">Login</Link>
+          <Link to="/register" className="nav-button">
+            Register
+          </Link>
+        </div>
       )}
     </header>
   );

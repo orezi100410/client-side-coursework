@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Classes from './pages/Classes';
 import Bookings from './pages/Bookings';
 import Login from './pages/Login';
+import Register from './pages/Register';
 import ProtectedRoute from './components/ProtectedRoute';
 import './App.css';
 
@@ -26,6 +27,8 @@ function App() {
         <Route path="/classes" element={<Classes />} />
 
         <Route path="/login" element={<Login />} />
+
+        <Route path="/register" element={<Register />} />
 
         <Route element={<ProtectedRoute />}>
           <Route path="/bookings" element={<Bookings />} />

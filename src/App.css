@@ -217,3 +217,52 @@ main > article p {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Login Form Styling */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+}
+
+.login-form label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.login-form input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  font-size: 1rem;
+}
+
+.login-form input:focus {
+  outline: 2px solid var(--primary);
+  border-color: var(--primary);
+}
+
+.login-form button {
+  padding: 13px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: var(--primary-dark);
+}
+
+.form-error {
+  color: #dc2626;
+  font-size: 0.9rem;
+  margin: 0;
+}
