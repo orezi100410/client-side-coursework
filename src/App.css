@@ -1,8 +1,10 @@
 
 main {
-  width: min(1200px, 92%);
+  width: 100%;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 55px 0;
+  padding: 55px 40px;
+  box-sizing: border-box;
 }
 
 main > h1 {
@@ -142,59 +144,7 @@ main > article p {
 
 
 
-/* Fitness class grid */
 
-main > h2 {
-  margin-bottom: 25px;
-}
-
-main:has(.class-card) {
-  display: block;
-}
-
-main > h2 + .class-card {
-  margin-top: 0;
-}
-
-main:has(.class-card) {
-  padding-bottom: 70px;
-}
-
-main .class-card {
-  min-height: 260px;
-}
-
-@media (min-width: 800px) {
-  main:has(.class-card) {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
-  }
-
-  main:has(.class-card) > h1,
-  main:has(.class-card) > p,
-  main:has(.class-card) > h2 {
-    grid-column: 1 / -1;
-  }
-
-  main:has(.class-card) > .class-card {
-    margin: 0;
-  }
-}
-
-@media (min-width: 601px) and (max-width: 799px) {
-  main:has(.class-card) {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-  }
-
-  main:has(.class-card) > h1,
-  main:has(.class-card) > p,
-  main:has(.class-card) > h2 {
-    grid-column: 1 / -1;
-  }
-}
 
 
 .book-button {
@@ -223,4 +173,47 @@ main .class-card {
   background: #aab5ae;
   cursor: not-allowed;
   opacity: 0.7;
+}
+
+/* Fitness Classes Page */
+
+.class-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.class-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.class-card h3 {
+  color: var(--primary-dark);
+  margin-bottom: 15px;
+}
+
+.class-card p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .class-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .class-grid {
+    grid-template-columns: 1fr;
+  }
 }
