@@ -63,9 +63,11 @@ main > article p {
   }
 }
 
+/* Mobile main content */
+
 @media (max-width: 600px) {
   main {
-    padding: 30px 0;
+    padding: 30px 16px;
   }
 
   main > article {
@@ -142,10 +144,7 @@ main > article p {
   }
 }
 
-
-
-
-
+/* Booking buttons */
 
 .book-button {
   margin-top: 18px;
@@ -157,6 +156,7 @@ main > article p {
   border-radius: 8px;
   font-weight: 600;
   transition: background 0.2s ease;
+  cursor: pointer;
 }
 
 .book-button:hover {
@@ -167,7 +167,6 @@ main > article p {
   outline: 3px solid #8bc34a;
   outline-offset: 3px;
 }
-
 
 .book-button:disabled {
   background: #aab5ae;
@@ -218,14 +217,14 @@ main > article p {
   }
 }
 
-
-/* Login Form Styling */
+/* Login and Register Forms */
 
 .login-form {
   display: flex;
   flex-direction: column;
   gap: 12px;
   max-width: 450px;
+  width: 100%;
 }
 
 .login-form label {
@@ -235,6 +234,7 @@ main > article p {
 
 .login-form input {
   width: 100%;
+  box-sizing: border-box;
   padding: 13px 15px;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -265,4 +265,37 @@ main > article p {
   color: #dc2626;
   font-size: 0.9rem;
   margin: 0;
+}
+
+/* Status messages */
+
+.status-message {
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+.status-loading {
+  color: var(--muted);
+}
+
+.status-error {
+  color: #dc2626;
+}
+
+.status-empty {
+  color: var(--muted);
+}
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  background: var(--primary);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  z-index: 200;
+}
+
+.skip-link:focus {
+  top: 10px;
 }

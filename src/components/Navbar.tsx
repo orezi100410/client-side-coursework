@@ -14,18 +14,22 @@ function Navbar() {
 
   return (
     <header className="navbar">
-      <Link to="/" className="navbar-logo">
+      <Link to="/" className="navbar-logo" aria-label="FitBook home">
         FitBook<span>.</span>
       </Link>
 
-      <nav className="nav-links">
+      <nav className="nav-links" aria-label="Main navigation">
         <Link to="/">Home</Link>
         <Link to="/classes">Classes</Link>
         <Link to="/bookings">My Bookings</Link>
       </nav>
 
       {token ? (
-        <button className="nav-button" onClick={handleLogout}>
+        <button
+          className="nav-button"
+          onClick={handleLogout}
+          type="button"
+        >
           Logout
         </button>
       ) : (
