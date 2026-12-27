@@ -1,7 +1,10 @@
+
 import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Classes from './pages/Classes';
 import Bookings from './pages/Bookings';
+import Login from './pages/Login';
+import ProtectedRoute from './components/ProtectedRoute';
 import './App.css';
 
 function App() {
@@ -10,16 +13,24 @@ function App() {
       <Navbar />
 
       <Routes>
-  <Route path="/" element={
-    <main>
-      <h1>FitBook</h1>
-      <p>Find and book your favourite fitness classes.</p>
-    </main>
-  } />
+        <Route
+          path="/"
+          element={
+            <main>
+              <h1>FitBook</h1>
+              <p>Find and book your favourite fitness classes.</p>
+            </main>
+          }
+        />
 
-  <Route path="/classes" element={<Classes />} />
-  <Route path="/bookings" element={<Bookings />} />
-</Routes>
+        <Route path="/classes" element={<Classes />} />
+
+        <Route path="/login" element={<Login />} />
+
+        <Route element={<ProtectedRoute />}>
+          <Route path="/bookings" element={<Bookings />} />
+        </Route>
+      </Routes>
     </>
   );
 }

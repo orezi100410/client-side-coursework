@@ -1,6 +1,17 @@
-import { Link } from 'react-router-dom';
+
+import { Link, useNavigate } from 'react-router-dom';
+import useAuthStore from '../store/authStore';
 
 function Navbar() {
+  const token = useAuthStore((state) => state.token);
+  const logout = useAuthStore((state) => state.logout);
+  const navigate = useNavigate();
+
+  const handleLogout = () => {
+    logout();
+    navigate('/');
+  };
+
   return (
     <header className="navbar">
       <Link to="/" className="navbar-logo">
@@ -13,9 +24,15 @@ function Navbar() {
         <Link to="/bookings">My Bookings</Link>
       </nav>
 
-      <Link to="/classes" className="nav-button">
-        Get Started
-      </Link>
+      {token ? (
+        <button className="nav-button" onClick={handleLogout}>
+          Logout
+        </button>
+      ) : (
+        <Link to="/login" className="nav-button">
+          Login
+        </Link>
+      )}
     </header>
   );
 }
