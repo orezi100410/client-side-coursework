@@ -137,7 +137,7 @@ I learned how reusable components, TypeScript interfaces, routing, form validati
 
 With more time, I would improve the authentication system by introducing a proper backend, secure password storage and real user accounts. I would also consider adding payment functionality and allowing users to view their booking history.
 
-I used ChatGPT as a learning and development assistant to help understand errors, review code, improve CSS and accessibility, develop tests and troubleshoot deployment. Approximately [insert your honest estimate]% of the submitted code was influenced by AI assistance. I reviewed and tested the changes and worked through the implementation to understand how the application functions.
+I used ChatGPT as a learning and development assistant to help understand errors, review code, improve CSS and accessibility, develop tests and troubleshoot deployment. Approximately 40% of the submitted code was influenced by AI assistance. I reviewed and tested the changes and worked through the implementation to understand how the application functions.
 
 ## AI Use Declaration
 
