@@ -145,4 +145,4 @@ I used ChatGPT as a learning and development assistant to help understand errors
 
 **Purpose:** Learning support, debugging, code explanations, CSS and accessibility improvements, test guidance, and deployment troubleshooting.
 
-**Approximate proportion of submitted code influenced:** [Insert your honest estimate].
+**Approximate proportion of submitted code influenced:** 40%.
