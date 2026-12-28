@@ -146,6 +146,7 @@ I also improved my understanding of responsive design and accessibility by testi
 With more time, I would improve the authentication system by introducing a backend, secure password storage and real user accounts. I would also consider adding payment functionality and booking history.
 
 Overall, this coursework has strengthened my practical React and TypeScript skills and helped me understand the development process from implementation and testing through to deployment.
+I used ChatGPT as a learning and development assistant to help understand errors, review code, improve CSS and accessibility, develop tests and troubleshoot deployment. Approximately 40% of the submitted code was influenced by AI assistance. I reviewed and tested the changes and worked through the implementation to understand how the application functions.
 
 ## AI Use Declaration
 
@@ -153,4 +154,4 @@ Overall, this coursework has strengthened my practical React and TypeScript skil
 
 **Purpose:** Learning support, debugging, code explanations, CSS and accessibility improvements, test guidance, and deployment troubleshooting.
 
-**Approximate proportion of submitted code influenced : 40%.
+**Approximate proportion of submitted code influenced:** 40%.
