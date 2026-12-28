@@ -30,7 +30,9 @@ describe('getClasses', () => {
 
     const result = await getClasses();
 
-    expect(fetchMock).toHaveBeenCalledWith('/data/classes.json');
+    expect(fetchMock).toHaveBeenCalledWith(
+  `${import.meta.env.BASE_URL}data/classes.json`
+);
     expect(result).toEqual(mockClasses);
     expect(result).toHaveLength(1);
   });

@@ -108,16 +108,20 @@ Each fitness class contains information such as:
 
 ## Screenshots
 
-Add screenshots of the following pages:
+Screenshots are available in the `public/screenshots/` folder.
 
 - Homepage
 - Classes page
+- My Bookings page
 - Login page
 - Registration page
-- My Bookings page
-- Mobile layout
-
-*Screenshots will be added to the project documentation.*
+- Mobile responsive layout
+- Desktop responsive layout
+- Lighthouse accessibility report
+- Reusable component screenshots
+- Automated test results
+- Production build results
+- Git commit history
 
 ## Authentication and Security
 
@@ -127,17 +131,21 @@ This is not production-grade authentication. User credentials are stored in loca
 
 ## Reflection
 
-Developing FitBook has helped me understand how to build a responsive single-page application using React and TypeScript. I chose the fitness booking domain because it allowed me to demonstrate different client-side development concepts through a practical application.
+## Reflection
 
-One of the main challenges was managing application state across different pages, particularly when users created, updated or cancelled bookings. I addressed this by using Zustand for global booking and authentication state, while keeping page-specific interactions in local component state.
+Developing FitBook has helped me improve my understanding of building responsive single-page applications using React and TypeScript. I chose the fitness class booking domain because it allowed me to demonstrate several client-side development concepts through a practical application.
 
-Another challenge was retrieving fitness class information from a JSON file and handling loading and error states. I created a separate service layer to manage the data request. During deployment, I also encountered an issue where the JSON file could not be loaded on GitHub Pages because of an incorrect asset path. I resolved this by using Vite's base URL when fetching the file.
+One of the main challenges was managing application state across different pages, particularly when users created, updated or cancelled bookings. I addressed this by using Zustand to manage global booking and authentication state, while keeping page-specific interactions in local component state. This helped me understand the importance of choosing appropriate state management approaches in React applications.
 
-I learned how reusable components, TypeScript interfaces, routing, form validation and automated testing contribute to a more organised and maintainable application. I also improved my understanding of responsive design and accessibility, including keyboard navigation and visible focus indicators.
+Another challenge was retrieving fitness class information from a JSON file and handling loading and error states. I created a separate service layer to manage data retrieval, which made the application more organised. During deployment, I also encountered an issue with loading JSON data on GitHub Pages because of an incorrect asset path. I resolved this by correcting the Vite base URL configuration.
 
-With more time, I would improve the authentication system by introducing a proper backend, secure password storage and real user accounts. I would also consider adding payment functionality and allowing users to view their booking history.
+I also learned how reusable components, TypeScript interfaces, React Router, form validation and automated testing contribute to a more maintainable application. Creating reusable components such as ClassCard, FormField and StatusMessage helped reduce code duplication. Writing tests with Vitest and React Testing Library improved my confidence in checking that important functionality worked correctly.
 
-I used ChatGPT as a learning and development assistant to help understand errors, review code, improve CSS and accessibility, develop tests and troubleshoot deployment. Approximately [insert your honest estimate]% of the submitted code was influenced by AI assistance. I reviewed and tested the changes and worked through the implementation to understand how the application functions.
+I also improved my understanding of responsive design and accessibility by testing the application at mobile and desktop screen sizes, checking keyboard navigation and using Lighthouse to identify areas for improvement.
+
+With more time, I would improve the authentication system by introducing a backend, secure password storage and real user accounts. I would also consider adding payment functionality and booking history.
+
+Overall, this coursework has strengthened my practical React and TypeScript skills and helped me understand the development process from implementation and testing through to deployment.
 
 ## AI Use Declaration
 
@@ -145,4 +153,4 @@ I used ChatGPT as a learning and development assistant to help understand errors
 
 **Purpose:** Learning support, debugging, code explanations, CSS and accessibility improvements, test guidance, and deployment troubleshooting.
 
-**Approximate proportion of submitted code influenced:** [Insert your honest estimate].
+**Approximate proportion of submitted code influenced : 40%.
