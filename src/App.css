@@ -126,6 +126,14 @@ main > article p {
 .nav-button:hover {
   background: var(--primary-dark);
 }
+  .nav-links a.nav-button {
+  color: #ffffff;
+}
+
+.nav-links a.nav-button:hover {
+  color: #ffffff;
+}
+
 
 @media (max-width: 600px) {
   .navbar {
@@ -195,7 +203,7 @@ main > article p {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
 }
 
-.class-card h3 {
+.class-card h2 {
   color: var(--primary-dark);
   margin-bottom: 15px;
 }

@@ -18,7 +18,7 @@ function ClassCard({
 }: ClassCardProps) {
   return (
     <article className="class-card">
-      <h3>{fitnessClass.name}</h3>
+      <h2>{fitnessClass.name}</h2>
 
       <p>{fitnessClass.description}</p>
       <p>Trainer: {fitnessClass.trainer}</p>
